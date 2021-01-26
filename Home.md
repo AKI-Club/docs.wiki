@@ -2,11 +2,11 @@
 Technical documentation on the games in AKI Corporation's Virtual Pro-Wrestling series.
 
 ## General Documentation
-* PlayStation-specific notes
-* N64-specific notes
+* [PlayStation-specific notes](/AKI-Club/docs/wiki/PlayStation-notes)
+* [N64-specific notes](/AKI-Club/docs/wiki/N64-notes)
 
 ## Game-Specific Documentation
-* Virtual Pro-Wrestling and WCW vs. the World
+* [Virtual Pro-Wrestling and WCW vs. the World](/AKI-Club/docs/wiki/VPW-PS1)
 * WCW vs. nWo: World Tour
 * Virtual Pro-Wrestling 64
 * WCW/nWo Revenge
