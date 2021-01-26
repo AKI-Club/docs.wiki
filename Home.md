@@ -7,8 +7,8 @@ Technical documentation on the games in AKI Corporation's Virtual Pro-Wrestling 
 
 ## Game-Specific Documentation
 * [Virtual Pro-Wrestling and WCW vs. the World](/AKI-Club/docs/wiki/VPW-PS1)
-* WCW vs. nWo: World Tour
-* Virtual Pro-Wrestling 64
+* [WCW vs. nWo: World Tour](/AKI-Club/docs/wiki/WorldTour)
+* [Virtual Pro-Wrestling 64](/AKI-Club/docs/wiki/VPW64)
 * WCW/nWo Revenge
 * WWF WrestleMania 2000
 * Virtual Pro-Wrestling 2
