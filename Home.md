@@ -15,3 +15,13 @@ Technical documentation on the games in AKI Corporation's Virtual Pro-Wrestling 
 * [WWF No Mercy](/AKI-Club/docs/wiki/NoMercy) (Nintendo 64)
 * [Def Jam Vendetta](/AKI-Club/docs/wiki/Vendetta) (PlayStation 2, GameCube)
 * [Def Jam: Fight for NY](/AKI-Club/docs/wiki/FFNY) (PlayStation 2, GameCube, Xbox)
+
+## External Links
+* [AJ's VPW Junk](https://vpw.ajworld.net/) - Most of the documentation is going to come from this archive, so if you want/need the info *now*...
+
+### Message Boards
+* [AKI Live](https://akilive.boards.net/)
+* [GenHex](https://gexhex.forumotion.com/)
+* [Old Skool Reunion](http://oldskoolreunion.com/forum/)
+* [VPW2 Dojo](https://www.tapatalk.com/groups/vpw2dojo/)
+* [WldFb Archive Forum](https://www.tapatalk.com/groups/wldfbarchiveforum/)
