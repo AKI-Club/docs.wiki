@@ -1,0 +1,1 @@
+todo: things that are shared between games, without platform-specific stuff
