@@ -2,5 +2,5 @@
 todo
 
 Known versions:
-* NTSC-U
-* PAL
+* NTSC-U (`NW2E`)
+* PAL (`NW2P`)
