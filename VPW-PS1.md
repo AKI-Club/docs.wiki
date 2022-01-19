@@ -5,3 +5,12 @@ Known Versions:
 * NTSC-J – Virtual Pro-Wrestling (`SLPS-00449`); first released version
 * NTSC-U – WCW vs. the World (`SLUS-00455`); adapted from NTSC-J release
 * PAL – WCW vs. the World (`SLES-00763`); based off of NTSC-U release
+
+## Executables
+| Filename      | Description
+|---------------|---------------|
+| `MAIN.EXE`    | The wrestling game |
+| `MOV.EXE`     | Movie player? |
+| `RESULT.EXE`  | ??? |
+| `SHINKOU.EXE` | Menus and such |
+| `STAFF.EXE`   | Credits sequence, probably |
