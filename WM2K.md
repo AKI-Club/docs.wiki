@@ -2,6 +2,6 @@
 todo
 
 Known versions:
-* NTSC-U
-* PAL
-* NTSC-J
+* NTSC-U (`NWXE`)
+* PAL (`NWXP`)
+* NTSC-J (`NWXJ`)
