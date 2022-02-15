@@ -15,6 +15,9 @@ Bitfields use one or more bytes to store multiple values in the space of one "lo
 ### BPP
 Acronym for "bits per pixel", the number of bits required to represent a single pixel in an image.
 
+### Breakpoint
+Breakpoints are used to stop code execution when a specific action happens. This includes, but is not limited to: reading, writing, executing.
+
 ### Hexadecimal
 A counting system that goes `0`-`9`, then `A`-`F`, then `10`, `11`, `12`...`1F`, `20` and so on.
 
