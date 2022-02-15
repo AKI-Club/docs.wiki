@@ -2,6 +2,7 @@
 Technical documentation on the games in AKI Corporation's Virtual Pro-Wrestling series.
 
 ## General Documentation
+* [The Basics](/AKI-Club/docs/wiki/basics)
 * [Glossary](/AKI-Club/docs/wiki/glossary)
 * [Shared Concepts](/AKI-Club/docs/wiki/shared-concepts)
 * [PlayStation-specific notes](/AKI-Club/docs/wiki/PlayStation-notes)
