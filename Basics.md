@@ -1,6 +1,10 @@
 # The Basics
 If you have never hacked a video game before, this is where you'll want to start.
 
+This article's core assumption is that you want to hack one (or more) of AKI Corporation's wrestling games on N64 (or PS1).
+
+Information about post-N64/PS1 games (i.e. Def Jam Vendetta, Def Jam: Fight for NY) is lacking at the moment.
+
 ## Tools
 You'll want to have the following items on hand for hacking any game:
 - the game itself (for N64 games, the Z64 ROM format is preferred)
@@ -10,7 +14,7 @@ You'll want to have the following items on hand for hacking any game:
 - ROM format conversion tool (optional; only needed for the N64 games in case your copy of the game is not in Z64 format)
 
 ### Emulators
-Some emulators are more focused on playing the games, versus debugging or developing them. In order to hack games, you will want a **debugging** emulator. While it is possible to hack games using an emulator without debugging tools, it requires external programs and is beyond the scope of this wiki.
+Some emulators are more focused on playing the games, versus debugging, hacking, or developing them. In order to hack games, you will want a **debugging** emulator. While it is possible to hack games using an emulator without debugging tools, it requires external programs (e.g. Cheat Engine) and is beyond the scope of this wiki.
 
 External scripting support is preferable, but not required.
 
@@ -26,12 +30,30 @@ While Mupen64Plus can be used, the core needs to be built with `DEBUGGER`, and t
 This wiki will assume the use of Project64, but the concepts should be adaptable to other emulators.
 
 #### Recommended PlayStation 1 Debugging Emulators
+As usual, you will need to obtain a PlayStation 1 BIOS for games to work correctly.
 - [PCSX-redux](https://github.com/grumpycoders/pcsx-redux) (Lua support; see [docs](https://pcsx-redux.consoledev.net/))
 
+### Calculator
+Your operating system's calculator should be good enough, assuming it can be put into a "Programmer" mode (or other mode that handles hex and binary numbers).
+
+### Hex Editor
+In order to make changes to the ROM, you will either need a hex editor, or you'll need to create your own tools to handle game data. Since this is a "Basics" article, we're just going to use a hex editor.
+
+On Windows, the preferred free hex editor is [HxD](https://mh-nexus.de/en/hxd/), though there are many other options, both free and commercial.
+
 ## Hexadecimal
-Humans use a base 10 counting system, often referred to as "decimal". Computers don't use base 10 by default, they use base 2, a.k.a. "binary". Of course, if we were forced to write/edit everything in binary, it would take forever to get anything done. For a large amount of computers, the smallest "regular" data type consists of 8 bits, or 1 byte. Each group of 4 bits makes a "single" hex character, with values ranging from `0` to `F`. That is to say, counting goes from `0`-`9` first, then `0xA` to `0xF`, followed by `0x10` (decimal 16).
+Humans prefer to use a base 10 counting system, often referred to as "decimal". Computers don't use base 10 by default, they use base 2, a.k.a. "binary". Of course, if we were forced to write/edit everything in binary, it would take forever to get anything done. For a large amount of computers, the smallest "regular" data type consists of 8 bits, or 1 byte. Each group of 4 bits makes a "single" hex character, with values ranging from `0` to `F`. That is to say, counting goes from `0`-`9` first, then `0xA` to `0xF`, followed by `0x10` (decimal 16).
+
+## (sub)Routines, Functions
+These words mean roughly the same thing. Routines are code locations that can be called (on MIPS-family processors, like the ones on N64 and PS1) via `jal` or `jalr`. They typically end with a `jr $ra` instruction.
 
 ## Pointers
 Pointers are variables that point to locations in memory. These locations can be used as-is, or have offsets added to them to reach a specific point.
+
+## Data Types
+(todo: explain data types, also explain how the CPU handles certain data types)
+
+## Text Encoding
+(todo: ascii, shift-jis, euc, unicode)
 
 (todo: more stuff for this doc)
