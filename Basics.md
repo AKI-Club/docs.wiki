@@ -5,7 +5,7 @@ This article's core assumption is that you want to hack one (or more) of AKI Cor
 
 Information about post-N64/PS1 games (i.e. Def Jam Vendetta, Def Jam: Fight for NY) is lacking at the moment.
 
-## Tools
+## Required Items and Tools
 You'll want to have the following items on hand for hacking any game:
 - the game itself (for N64 games, the Z64 ROM format is preferred)
 - an emulator ***with debugging capabilities***
@@ -37,7 +37,7 @@ As usual, you will need to obtain a PlayStation 1 BIOS for games to work correct
 Your operating system's calculator should be good enough, assuming it can be put into a "Programmer" mode (or other mode that handles hex and binary numbers).
 
 ### Hex Editor
-In order to make changes to the ROM, you will either need a hex editor, or you'll need to create your own tools to handle game data. Since this is a "Basics" article, we're just going to use a hex editor.
+In order to make changes to the ROM, you will need a hex editor. (Alternatively, you could create your own tools to handle game data, but this is a "Basics" article, so we're just going to assume the use of a hex editor.)
 
 On Windows, the preferred free hex editor is [HxD](https://mh-nexus.de/en/hxd/), though there are many other options, both free and commercial.
 
@@ -54,6 +54,15 @@ Pointers are variables that point to locations in memory. These locations can be
 (todo: explain data types, also explain how the CPU handles certain data types)
 
 ## Text Encoding
-(todo: ascii, shift-jis, euc, unicode)
+Storing text is not exactly straightforward, given the amount of characters used in languages around the world.
+
+### ASCII
+"Standard" character encoding, with English alphabet, numbers, and punctuation (among other characters).
+
+### [EUC-JP](https://en.wikipedia.org/wiki/Extended_Unix_Code)
+(todo: explain more; only used up to and including Revenge)
+
+### [Shift JIS](https://en.wikipedia.org/wiki/Shift_JIS)
+(todo: explain more; used in WM2000 and later)
 
 (todo: more stuff for this doc)
