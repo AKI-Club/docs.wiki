@@ -60,10 +60,12 @@ Storing text is not exactly straightforward, given the amount of characters used
 ### ASCII
 "Standard" character encoding, with English alphabet, numbers, and punctuation (among other characters).
 
-### [EUC-JP](https://en.wikipedia.org/wiki/Extended_Unix_Code)
-(todo: explain more; only used up to and including Revenge)
+### [EUC-JP](https://en.wikipedia.org/wiki/Extended_Unix_Code#EUC-JP)
+EUC-JP is the Japanese variant of EUC. This format is used in WCW vs. nWo World Tour, Virtual Pro-Wrestling 64, and WCW/nWo Revenge.
+
+It may or may not be used in the PS1 games. Games after WCW/nWo Revenge use Shift JIS instead.
 
 ### [Shift JIS](https://en.wikipedia.org/wiki/Shift_JIS)
-(todo: explain more; used in WM2000 and later)
+Shift JIS is another (formerly) common encoding for Japanese characters. It is used in WWF WrestleMania 2000 and later (including some XML comments in Def Jam: Fight For NY).
 
 (todo: more stuff for this doc)
