@@ -46,7 +46,7 @@ On Windows, the preferred free hex editor is [HxD](https://mh-nexus.de/en/hxd/),
 Humans prefer to use a base 10 counting system, often referred to as "decimal". Computers don't use base 10 by default, they use base 2, a.k.a. "binary". Of course, if we were forced to write/edit everything in binary, it would take forever to get anything done. For a large amount of computers, the smallest "regular" data type consists of 8 bits, or 1 byte. Each group of 4 bits makes a "single" hex character, with values ranging from `0` to `F`. That is to say, counting goes from `0`-`9` first, then `0xA` to `0xF`, followed by `0x10` (decimal 16).
 
 ## (sub)Routines, Functions
-These words mean roughly the same thing. Routines are code locations that can be called (on MIPS-family processors, like the ones on N64 and PS1) via `jal` or `jalr`. They typically end with a `jr $ra` instruction.
+These words mean roughly the same thing. Routines are code locations that can be called (on MIPS-family processors, like the ones on N64 and PS1) via `jal` or `jalr`. They typically end with a `jr $ra` instruction (but be aware of the delay slot; the instruction after the `jr $ra` also gets executed).
 
 ## Pointers
 Pointers are variables that point to locations in memory. These locations can be used as-is, or have offsets added to them to reach a specific point.
