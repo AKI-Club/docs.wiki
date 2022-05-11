@@ -32,6 +32,7 @@ This wiki will assume the use of Project64, but the concepts should be adaptable
 #### Recommended PlayStation 1 Debugging Emulators
 As usual, you will need to obtain a PlayStation 1 BIOS for games to work correctly.
 - [PCSX-redux](https://github.com/grumpycoders/pcsx-redux) (Lua support; see [docs](https://pcsx-redux.consoledev.net/))
+- [BizHawk](https://github.com/TASEmulators/BizHawk) (has Lua support; see [docs](https://tasvideos.org/Bizhawk/LuaFunctions))
 
 ### Calculator
 Your operating system's calculator should be good enough, assuming it can be put into a "Programmer" mode (or other mode that handles hex and binary numbers).
