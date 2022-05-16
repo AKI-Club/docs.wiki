@@ -46,4 +46,9 @@ Once you've keyed in your settings, press the Search button to start the search.
 From there, it's just a matter of honing in on what you want.
 
 ## Breakpoints
-todo
+A breakpoint stops code execution upon certain events. There are three main breakpoint types:
+- Read &ndash; Program breaks on reading a memory location.
+- Write &ndash; Program breaks on writing a memory location.
+- Execute &ndash; Program breaks when a code location is about to run.
+
+(more todo)
