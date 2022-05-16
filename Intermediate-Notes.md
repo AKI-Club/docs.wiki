@@ -33,8 +33,8 @@ After a search has started, more options can appear based on the Value type:
 - `int16` &ndash; 2 bytes
 - `int32` &ndash; 4 bytes
 - `int64` &ndash; 8 bytes
-- `float` &ndash; floating point value
-- `double` &ndash; double-precision value
+- `float` &ndash; floating point value (4 bytes)
+- `double` &ndash; double-precision value (8 bytes)
 - `string` &ndash; text
 
 The "Unsigned" checkbox is useful if you know the value has no reason to go into the negatives.
