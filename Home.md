@@ -7,6 +7,7 @@ Technical documentation on the games in AKI Corporation's Virtual Pro-Wrestling 
 * [Shared Concepts](/AKI-Club/docs/wiki/shared-concepts)
 * [PlayStation-specific notes](/AKI-Club/docs/wiki/PlayStation-notes)
 * [N64-specific notes](/AKI-Club/docs/wiki/N64-notes)
+* [Intermediate notes](/AKI-Club/docs/wiki/intermediate)
 
 ## Game-Specific Documentation
 * [Virtual Pro-Wrestling and WCW vs. the World](/AKI-Club/docs/wiki/VPW-PS1) (PlayStation 1)
