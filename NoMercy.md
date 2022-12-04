@@ -9,5 +9,5 @@ Known versions:
 * June 2000 development build
 * July 2000 development build
 * August 2000 development build
-* September 2000 development build
+* [September 2000 development build](https://forestillusion.com/2022/wwf-no-mercy-usa-prototype)
 * PAL development build
